@@ -1,0 +1,9 @@
+chuck granular:0:love.wav
+chuck granular:1:love.wav
+chuck granular:2:love.wav
+chuck granular:3:love.wav
+chuck granular:4:love.wav
+chuck granular:5:love.wav
+chuck granular:6:love.wav
+chuck granular:7:love.wav
+chuck granular:8:love.wav
